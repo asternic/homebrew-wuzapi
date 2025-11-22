@@ -1,0 +1,13 @@
+* Wuzapi Homebrew recipe
+
+[[https://brew.sh/][Homebrew]] recipe for [[https://github.com/asternic/wuzapi][wuzapi]], a RESTful API and json-rpc service for WhatsApp using the [[https://github.com/tulir/whatsmeow][whatsmeow]] library.
+
+** Installation
+
+#+begin_src bash
+brew install asternic/wuzapi/wuzapi
+#+end_src
+
+** Wuzapi docs
+
+See the [[https://github.com/asternic/wuzapi#configuration][wuzapi documentation]] for details.
